@@ -1,0 +1,98 @@
+body {
+    font-family: Helvetica;
+    background: linear-gradient(to bottom, #f7f3e9, #e8f1ec);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(to right, #2f5d50, #4d7c6f);
+    color: white;
+    padding: 30px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.main-heading {
+    text-align: center;
+    font-size: 40px;
+    margin: 0;
+    color: white;
+}
+
+.logo {
+    width: 180px;
+    max-width: 100%;
+    display: block;
+    margin: 0 auto 10px auto;
+}
+
+header h2 {
+    margin-top: 10px;
+    margin-bottom: 0;
+    font-size: 18px;
+    font-weight: normal;
+    letter-spacing: 0.5px;
+}
+
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+main h2 {
+    margin-top: 35px;
+    margin-bottom: 15px;
+    color: #2f5d50;
+    background-color: #dcebe4;
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 20px;
+}
+
+table {
+    width: 100%;
+    margin: 0 auto 30px auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+th,
+td {
+    border: 1px solid #d6d6d6;
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #2f5d50;
+    color: white;
+    font-size: 16px;
+}
+
+tr:nth-child(even) {
+    background-color: #f7faf8;
+}
+
+tr:hover {
+    background-color: #eef6f2;
+}
+
+.sub-item {
+    font-size: 0.9em;
+    color: #666;
+    font-style: italic;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 20px;
+    font-size: 14px;
+    background-color: #dcebe4;
+    color: #2f5d50;
+    border-top: 2px solid #b7d3c7;
+}
